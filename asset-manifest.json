@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/Portfolio-new/static/css/main.1f3814f5.css",
+    "main.js": "/Portfolio-new/static/js/main.48dd6d2a.js",
+    "static/js/453.acca0757.chunk.js": "/Portfolio-new/static/js/453.acca0757.chunk.js",
+    "static/media/video2.mp4": "/Portfolio-new/static/media/video2.99450fa2fbdc82c32ae2.mp4",
+    "static/media/video.mp4": "/Portfolio-new/static/media/video.e9755ed8ece9845e3541.mp4",
+    "static/media/imgabout1.jpg": "/Portfolio-new/static/media/imgabout1.5d71d261c79e694157be.jpg",
+    "static/media/imge1.png": "/Portfolio-new/static/media/imge1.ae9d25b8ad600744d6c6.png",
+    "static/media/menuhome.png": "/Portfolio-new/static/media/menuhome.2bb6feb3eb66bba5cee4.png",
+    "static/media/snopshot.png": "/Portfolio-new/static/media/snopshot.5ba05130faa85bc81984.png",
+    "static/media/tiktok3.png": "/Portfolio-new/static/media/tiktok3.8f866511499e84f8171a.png",
+    "static/media/tiktok1.png": "/Portfolio-new/static/media/tiktok1.d13da616b3f16d3c13ae.png",
+    "static/media/tiktok4.png": "/Portfolio-new/static/media/tiktok4.005230ee3be85168fb94.png",
+    "static/media/menu.png": "/Portfolio-new/static/media/menu.cf9ebd2e3167c2a35538.png",
+    "static/media/tiktok2.png": "/Portfolio-new/static/media/tiktok2.2567a01672628c61583a.png",
+    "static/media/E-comerce1.png": "/Portfolio-new/static/media/E-comerce1.17c5e0fa9c50806ba4d8.png",
+    "static/media/Adventure.png": "/Portfolio-new/static/media/Adventure.bcadfcfe5079b79add87.png",
+    "static/media/Screenshot (1).png": "/Portfolio-new/static/media/Screenshot (1).e5cf52e8a2cfd7c7fdb8.png",
+    "static/media/game.png": "/Portfolio-new/static/media/game.d7757bd917b9f642b1ae.png",
+    "static/media/Befa-finance.png": "/Portfolio-new/static/media/Befa-finance.3fd12c5e5efe91bea214.png",
+    "static/media/onlaptop.png": "/Portfolio-new/static/media/onlaptop.53af733ae0ba6ccf721e.png",
+    "index.html": "/Portfolio-new/index.html",
+    "main.1f3814f5.css.map": "/Portfolio-new/static/css/main.1f3814f5.css.map",
+    "main.48dd6d2a.js.map": "/Portfolio-new/static/js/main.48dd6d2a.js.map",
+    "453.acca0757.chunk.js.map": "/Portfolio-new/static/js/453.acca0757.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1f3814f5.css",
+    "static/js/main.48dd6d2a.js"
+  ]
+}
