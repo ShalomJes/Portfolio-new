@@ -3,13 +3,11 @@ import React from "react";
 // import '../bg-images/imge1.png'
 
 // import ''
-import { useNavigate } from "react-router-dom";
 import { FaGithub, FaInstagram, FaTelegram } from "react-icons/fa";
 import { TypeAnimation } from "react-type-animation";
 import { motion } from "framer-motion";
 import Header from "./Header";
 const Bnner = () => {
-  const navigate = useNavigate();
   const variants = {
     hidden: { opacity: 0, y: -70 },
     show: { opacity: 1, y: 0, transition: { duration: 2 } }, // Increase duration to slow down
@@ -44,7 +42,6 @@ const Bnner = () => {
                 <TypeAnimation
                   sequence={[
                     "Turning designs into Webs,",
-                    ,
                     2000,
                     "Integrating APIs,",
                     2000,
@@ -81,6 +78,7 @@ const Bnner = () => {
                   Contct Me{" "}
                 </a>
                 <a
+                rel="noreferrer"
                   href="https://drive.google.com/file/d/1fkRxsaPHWlrV8yq0J6RVtu5c_SZFhjQE/view?usp=sharing"
                   target="_blank"
                   className="text-gradient text-[1.3rem]"
@@ -94,13 +92,13 @@ const Bnner = () => {
                 whileInView={"show"}
                 className="flex text-[20px] mx-auto gap-3 px-3 justify-start"
               >
-                <a href="https://t.me/Shal_jesus" target="_blank">
+                <a href="https://t.me/Shal_jesus" target="_blank" rel="noreferrer">
                   <FaTelegram />
                 </a>
-                <a href="#">
+                <a href=" ">
                   <FaInstagram />
                 </a>
-                <a href="https://github.com/ShalomJes" target="_blank">
+                <a href="https://github.com/ShalomJes" target="_blank" rel="noreferrer">
                   <FaGithub />
                 </a>
               </motion.div>
@@ -117,7 +115,7 @@ const Bnner = () => {
               <div className="overlay brrds brrds"></div>
               <img
                 src={Image}
-                alt="my picture"
+                alt="my img"
                 className="h-[400px] w-[400px]  pt-2 brrds brrds] max-w-none"
               />
             </motion.div>

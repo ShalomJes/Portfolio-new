@@ -1,4 +1,3 @@
-import react from "react";
 import "../bg-images/tiktok4.png";
 const DetailSrvice = () => {
   const imgs = [
@@ -16,7 +15,7 @@ const DetailSrvice = () => {
   ];
 
   return (
-    <div class="bg-blue-900 overflow-y-scroll bg-no- bg-cover text-white h-screen bg-[url('./bg-images/blured-2.jpg')]">
+    <div className="bg-blue-900 overflow-y-scroll bg-no- bg-cover text-white h-screen bg-[url('./bg-images/blured-2.jpg')]">
       <div className="container mx-12 flex items-center justify-center  flex-col ">
         <div className=" flex flex-col justify-center items-center">
           <div className=" mt-24 " id="development">
@@ -43,6 +42,7 @@ const DetailSrvice = () => {
                     className="w-[300px] object-cover aspect-auto h-[200px] group-hover:scale-125 transition-all duration-500 bg-contain"
                     key={index}
                     src={img}
+                    alt=""
                   />
                 </div>
               );
@@ -70,6 +70,7 @@ const DetailSrvice = () => {
                     className="w-[500px] object-cover aspect-auto h-[300px] group-hover:scale-125 transition-all duration-500 bg-co"
                     key={index}
                     src={img}
+                    alt=""
                   />
                 </div>
               );

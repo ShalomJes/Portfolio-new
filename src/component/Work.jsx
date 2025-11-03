@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 // import ''
-import { FaGithub, FaInstagram, FaTelegram } from "react-icons/fa";
+import { FaGithub } from "react-icons/fa";
 import video from "../bg-images/video.mp4";
 import video2 from "../bg-images/video2.mp4";
 const Work = () => {
@@ -56,7 +56,7 @@ const Work = () => {
               <div className="group-hover:bg-black/75 w-full h-full absolute z-40 transition-all duration-300 "></div>
               <img
                 src={Image2}
-                alt="image from shoping project "
+                alt="img from shoping project "
                 className=" w-full object-fill h-[250px] group-hover:scale-125 transition-all duration-500"
               />
 
@@ -65,6 +65,7 @@ const Work = () => {
                          transition-all duration-500 z-50"
               >
                 <a
+                rel="noreferrer"
                   href="https://shalselam.github.io/E-comerce-New/"
                   target="_blank"
                 >
@@ -89,7 +90,7 @@ const Work = () => {
               <div className="group-hover:bg-black/75 w-full h-full absolute z-40 transition-all duration-300 "></div>
               <img
                 src={Image5}
-                alt="image from shoping project "
+                alt="img from shoping project "
                 className=" w-full object-fill h-[250px] group-hover:scale-125 transition-all duration-500"
               />
 
@@ -98,6 +99,7 @@ const Work = () => {
                          transition-all duration-500 z-50"
               >
                 <a
+                rel="noreferrer"
                   href="https://shalselam.github.io/Adventure-Ethiopia/"
                   target="_blank"
                 >
@@ -135,6 +137,7 @@ const Work = () => {
                          transition-all duration-500 z-50"
               >
                 <a
+                  rel="noreferrer"
                   href="https://shalselam.github.io/Adventure-Ethiopia/"
                   target="_blank"
                 >
@@ -172,6 +175,7 @@ const Work = () => {
                          transition-all duration-500 z-50"
               >
                 <a
+                rel="noreferrer"
                   href="https://shalselam.github.io/Adventure-Ethiopia/"
                   target="_blank"
                 >
@@ -196,7 +200,7 @@ const Work = () => {
               <div className="group-hover:bg-black/75 w-full h-full absolute z-40 transition-all duration-300 "></div>
               <img
                 src={Image6}
-                alt="image from shoping project "
+                alt="img from shoping project "
                 className=" w-full object-fill h-[250px] group-hover:scale-125 transition-all duration-500"
               />
 
@@ -205,6 +209,7 @@ const Work = () => {
                          transition-all duration-500 z-50"
               >
                 <a
+                rel="noreferrer"
                   href="https://shalselam.github.io/Adventure-Ethiopia/"
                   target="_blank"
                 >
@@ -230,7 +235,7 @@ const Work = () => {
               <div className="group-hover:bg-black/75 w-full h-full absolute z-40 transition-all duration-300 "></div>
               <img
                 src={Image3}
-                alt="image from shoping project "
+                alt="img from shoping project "
                 className="group-hover:scale-125 w-full object-fill h-[250px] transition-all duration-500"
               />
 
@@ -239,6 +244,7 @@ const Work = () => {
                          transition-all duration-500 z-50"
               >
                 <a
+                rel="noreferrer"
                   href="https://github.com/shalselam/diceGame.git"
                   target="_blank"
                 >
@@ -264,7 +270,7 @@ const Work = () => {
               <div className="group-hover:bg-black/75 w-full h-full absolute z-40 transition-all duration-300 "></div>
               <img
                 src={Image4}
-                alt="image from shoping project "
+                alt="img from shoping project "
                 className="group-hover:scale-125 w-full object-fill h-[250px]  transition-all duration-500"
               />
 
@@ -273,6 +279,7 @@ const Work = () => {
                          transition-all duration-500 z-50 "
               >
                 <a
+                rel="noreferrer"
                   href="https://github.com/shalselam/hotelShali.git"
                   target="_blank"
                 >

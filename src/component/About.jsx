@@ -2,7 +2,7 @@ import React from "react";
 import img from "../bg-images/imgabout1.jpg";
 import CountUP from "react-countup";
 import { useInView } from "react-intersection-observer";
-import { inView, motion } from "framer-motion";
+import { motion } from "framer-motion";
 
 const About = () => {
   const [Ref, inView] = useInView({

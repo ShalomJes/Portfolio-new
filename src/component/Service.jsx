@@ -1,7 +1,5 @@
 import React from "react";
 import { BsArrowUpRight } from "react-icons/bs";
-// import { Link } from 'react-router-dom'
-import DetailSrvice from "./DetailSrvice";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 
@@ -67,7 +65,7 @@ const Service = () => {
           >
             <div>
               {services.map((Servs, index) => {
-                const { name, description, link } = Servs;
+                const { name, description } = Servs;
 
                 return (
                   <div
